@@ -62,26 +62,27 @@ Scarica il pacchetto della skill:
 > caso ricomprimi la cartella `prompt-athena/` in un unico file ZIP prima di
 > caricarla.
 
-### Passo 2 — Verifica l'esecuzione di codice
+### Passo 2 — Apri le competenze
+Nell'interfaccia in italiano di Claude le skill si chiamano **competenze**.
 1. Accedi a [Claude.ai](https://claude.ai).
-2. Apri il menu del tuo account (in basso a sinistra) e scegli **Settings**
-   (Impostazioni), poi **Capabilities** (Funzionalità).
-3. Verifica che l'**esecuzione di codice** sia attiva. Se è disattivata le
-   skill compaiono in grigio.
+2. Nella barra laterale clicca **Personalizza** e poi **Competenze**.
+> Se le competenze appaiono disattivate (in grigio), abilita l'esecuzione del
+> codice in **Impostazioni > Funzionalità**.
 > Piani Team ed Enterprise: l'abilitazione si fa a livello di organizzazione
-> (Organization settings > Plugins & skills). Se non vedi l'opzione per caricare
-> skill, chiedi all'amministratore: può aver disattivato le skill create dagli
-> utenti.
+> (Impostazioni organizzazione > Plugin e competenze). Se non trovi l'opzione
+> per caricare competenze, chiedi all'amministratore: può aver disattivato le
+> competenze create dagli utenti.
 ### Passo 3 — Carica la skill
-1. Apri **Customize** (Personalizza) e vai in **Skills**.
-2. Clicca il pulsante **+**, poi **Create skill** (Crea skill) e scegli
-   **Upload a skill** (Carica una skill).
-3. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
-4. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco
-   delle skill.
-5. Assicurati che l'interruttore della skill sia **attivo** (on).
-> Le voci di menu possono cambiare con gli aggiornamenti di Claude. Se non trovi
-> **Customize**, cerca la sezione **Skills** in Settings > Capabilities.
+1. In **Personalizza > Competenze** clicca il pulsante **+**, poi
+   **+ Crea competenza** e scegli **Carica una competenza**.
+2. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
+3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco
+   delle competenze.
+4. Assicurati che l'interruttore della competenza sia **attivo**.
+> I nomi delle voci possono cambiare con gli aggiornamenti di Claude e variare
+> tra le versioni dell'interfaccia (in alcune compare "I tuoi plugin"). Fa fede
+> la guida ufficiale
+> [Usa le competenze in Claude](https://support.claude.com/it/articles/12512180-using-skills-in-claude).
 ### Passo 4 — Prova che funzioni
 
 Apri una nuova conversazione e scrivi, per esempio:
