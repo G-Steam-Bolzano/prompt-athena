@@ -62,23 +62,26 @@ Scarica il pacchetto della skill:
 > caso ricomprimi la cartella `prompt-athena/` in un unico file ZIP prima di
 > caricarla.
 
-### Passo 2 — Apri la gestione delle skill
-
+### Passo 2 — Verifica l'esecuzione di codice
 1. Accedi a [Claude.ai](https://claude.ai).
-2. In basso a sinistra apri il menu del tuo account e scegli **Settings**
-   (Impostazioni).
-3. Vai nella sezione **Capabilities** (Funzionalità).
-4. Verifica che **Code execution** (esecuzione di codice) sia attivo.
-5. Apri **Skills**.
-
+2. Apri il menu del tuo account (in basso a sinistra) e scegli **Settings**
+   (Impostazioni), poi **Capabilities** (Funzionalità).
+3. Verifica che l'**esecuzione di codice** sia attiva. Se è disattivata le
+   skill compaiono in grigio.
+> Piani Team ed Enterprise: l'abilitazione si fa a livello di organizzazione
+> (Organization settings > Plugins & skills). Se non vedi l'opzione per caricare
+> skill, chiedi all'amministratore: può aver disattivato le skill create dagli
+> utenti.
 ### Passo 3 — Carica la skill
-
-1. Clicca **Upload skill** (Carica skill).
-2. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
-3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco
+1. Apri **Customize** (Personalizza) e vai in **Skills**.
+2. Clicca il pulsante **+**, poi **Create skill** (Crea skill) e scegli
+   **Upload a skill** (Carica una skill).
+3. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
+4. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco
    delle skill.
-4. Assicurati che l'interruttore della skill sia **attivo** (on).
-
+5. Assicurati che l'interruttore della skill sia **attivo** (on).
+> Le voci di menu possono cambiare con gli aggiornamenti di Claude. Se non trovi
+> **Customize**, cerca la sezione **Skills** in Settings > Capabilities.
 ### Passo 4 — Prova che funzioni
 
 Apri una nuova conversazione e scrivi, per esempio:
