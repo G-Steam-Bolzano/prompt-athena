@@ -45,7 +45,7 @@ scarica l'ultima versione e importala quando esce un aggiornamento.
 - Un account su [Claude.ai](https://claude.ai) con un piano che supporta le
   skill personalizzate.
 - L'esecuzione del codice abilitata (serve per far funzionare le skill): la
-  trovi in **Impostazioni > Funzionalità**. Se non è attiva, la skill
+  trovi in **Personalizza > Funzionalità**. Se non è attiva, la skill
   appare disattivata.
 
 ### Passo 1 — Scarica il pacchetto
@@ -67,7 +67,7 @@ Scarica il pacchetto della skill:
 1. Accedi a [Claude.ai](https://claude.ai).
 2. Nel menu principale clicca **Plugin**.
 > Se la skill risulta disattivata (in grigio), abilita l'esecuzione del codice
-> in **Impostazioni > Funzionalità**.
+> in **Personalizza > Funzionalità**.
 > Piani Team ed Enterprise: l'abilitazione si fa a livello di organizzazione
 > (Impostazioni organizzazione > Plugin e competenze). Se non trovi l'opzione
 > per caricare, chiedi all'amministratore: può aver disattivato il caricamento
@@ -77,9 +77,8 @@ Scarica il pacchetto della skill:
 2. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
 3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco.
 4. Assicurati che l'interruttore sia **attivo**.
-> I nomi delle voci possono cambiare con gli aggiornamenti di Claude e variare
-> tra le versioni dell'interfaccia (in alcune compaiono **Personalizza >
-> Competenze**). Fa fede la guida ufficiale
+> I nomi delle voci possono cambiare con gli aggiornamenti di Claude. Fa fede la
+> guida ufficiale
 > [Usa le competenze in Claude](https://support.claude.com/it/articles/12512180-using-skills-in-claude).
 ### Passo 4 — Prova che funzioni
 
@@ -225,7 +224,7 @@ skill `prompt-athena`.
 ## Problemi comuni
 
 - **Non vedo "Carica plugin":** abilita prima l'esecuzione del codice in
-  **Impostazioni > Funzionalità**; se ancora non appare, il tuo piano potrebbe
+  **Personalizza > Funzionalità**; se ancora non appare, il tuo piano potrebbe
   non supportare le skill personalizzate.
 - **Il caricamento viene rifiutato:** controlla di star caricando un file ZIP
   (`.skill` è uno ZIP) e che al suo interno ci sia la cartella `prompt-athena/`
