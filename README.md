@@ -44,8 +44,9 @@ scarica l'ultima versione e importala quando esce un aggiornamento.
 
 - Un account su [Claude.ai](https://claude.ai) con un piano che supporta le
   skill personalizzate.
-- L'esecuzione di codice abilitata (serve per far funzionare le skill): la
-  trovi in **Settings > Capabilities**. Se non è attiva, le skill non compaiono.
+- L'esecuzione del codice abilitata (serve per far funzionare le competenze): la
+  trovi in **Impostazioni > Funzionalità**. Se non è attiva, le competenze
+  appaiono disattivate.
 
 ### Passo 1 — Scarica il pacchetto
 
@@ -214,8 +215,8 @@ costruisce prompt.
 Gli assistenti non aggiornano le skill da soli per gli account individuali.
 Quando esce una nuova versione, scarica di nuovo il pacchetto e ricaricalo:
 
-- **Claude:** in **Settings > Capabilities > Skills** rimuovi la versione
-  precedente di `prompt-athena` e carica il nuovo `prompt-athena.skill`.
+- **Claude:** in **Personalizza > Competenze** rimuovi la versione precedente
+  di `prompt-athena` e carica il nuovo `prompt-athena.skill`.
 - **Gemini:** nella pagina **Skills** ricarica il pacchetto `prompt-athena.zip`
   (o la cartella), oppure chiedi a Gemini di aggiornare la skill e i suoi file.
 - **Mistral:** in **Contesto > Skills** reimporta la cartella aggiornata della
@@ -226,9 +227,9 @@ skill `prompt-athena`.
 
 ## Problemi comuni
 
-- **Non vedo "Skills" nelle impostazioni:** abilita prima **Code execution** in
-  Capabilities; se ancora non appare, il tuo piano potrebbe non supportare le
-  skill personalizzate.
+- **Non vedo "Competenze" in Personalizza:** abilita prima l'esecuzione del
+  codice in **Impostazioni > Funzionalità**; se ancora non appare, il tuo piano
+  potrebbe non supportare le competenze personalizzate.
 - **Il caricamento viene rifiutato:** controlla di star caricando un file ZIP
   (`.skill` è uno ZIP) e che al suo interno ci sia la cartella `prompt-athena/`
   con dentro `SKILL.md`.
