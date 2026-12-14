@@ -73,7 +73,7 @@ Scarica il pacchetto della skill:
 > per caricare, chiedi all'amministratore: può aver disattivato il caricamento
 > da parte degli utenti.
 ### Passo 3 — Carica la skill
-1. In **Plugin** clicca **Carica plugin**.
+1. In **Plugin** clicca **Aggiungi** e scegli **Carica plugin**.
 2. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
 3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco.
 4. Assicurati che l'interruttore sia **attivo**.
@@ -212,7 +212,7 @@ Gli assistenti non aggiornano le skill da soli per gli account individuali.
 Quando esce una nuova versione, scarica di nuovo il pacchetto e ricaricalo:
 
 - **Claude:** in **Plugin** rimuovi la versione precedente di `prompt-athena` e
-  carica il nuovo `prompt-athena.skill` con **Carica plugin**.
+  carica il nuovo `prompt-athena.skill` con **Aggiungi > Carica plugin**.
 - **Gemini:** nella pagina **Skills** ricarica il pacchetto `prompt-athena.zip`
   (o la cartella), oppure chiedi a Gemini di aggiornare la skill e i suoi file.
 - **Mistral:** in **Contesto > Skills** reimporta la cartella aggiornata della
@@ -223,7 +223,7 @@ skill `prompt-athena`.
 
 ## Problemi comuni
 
-- **Non vedo "Carica plugin":** abilita prima l'esecuzione del codice in
+- **Non vedo "Carica plugin" sotto "Aggiungi":** abilita prima l'esecuzione del codice in
   **Personalizza > Funzionalità**; se ancora non appare, il tuo piano potrebbe
   non supportare le skill personalizzate.
 - **Il caricamento viene rifiutato:** controlla di star caricando un file ZIP
