@@ -44,9 +44,9 @@ scarica l'ultima versione e importala quando esce un aggiornamento.
 
 - Un account su [Claude.ai](https://claude.ai) con un piano che supporta le
   skill personalizzate.
-- L'esecuzione del codice abilitata (serve per far funzionare le competenze): la
-  trovi in **Impostazioni > Funzionalità**. Se non è attiva, le competenze
-  appaiono disattivate.
+- L'esecuzione del codice abilitata (serve per far funzionare le skill): la
+  trovi in **Impostazioni > Funzionalità**. Se non è attiva, la skill
+  appare disattivata.
 
 ### Passo 1 — Scarica il pacchetto
 
@@ -63,26 +63,23 @@ Scarica il pacchetto della skill:
 > caso ricomprimi la cartella `prompt-athena/` in un unico file ZIP prima di
 > caricarla.
 
-### Passo 2 — Apri le competenze
-Nell'interfaccia in italiano di Claude le skill si chiamano **competenze**.
+### Passo 2 — Apri i plugin
 1. Accedi a [Claude.ai](https://claude.ai).
-2. Nella barra laterale clicca **Personalizza** e poi **Competenze**.
-> Se le competenze appaiono disattivate (in grigio), abilita l'esecuzione del
-> codice in **Impostazioni > Funzionalità**.
+2. Nel menu principale clicca **Plugin**.
+> Se la skill risulta disattivata (in grigio), abilita l'esecuzione del codice
+> in **Impostazioni > Funzionalità**.
 > Piani Team ed Enterprise: l'abilitazione si fa a livello di organizzazione
 > (Impostazioni organizzazione > Plugin e competenze). Se non trovi l'opzione
-> per caricare competenze, chiedi all'amministratore: può aver disattivato le
-> competenze create dagli utenti.
+> per caricare, chiedi all'amministratore: può aver disattivato il caricamento
+> da parte degli utenti.
 ### Passo 3 — Carica la skill
-1. In **Personalizza > Competenze** clicca il pulsante **+**, poi
-   **+ Crea competenza** e scegli **Carica una competenza**.
+1. In **Plugin** clicca **Carica plugin**.
 2. Seleziona il file `prompt-athena.skill` scaricato al Passo 1.
-3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco
-   delle competenze.
-4. Assicurati che l'interruttore della competenza sia **attivo**.
+3. Attendi che il caricamento finisca: `prompt-athena` comparirà nell'elenco.
+4. Assicurati che l'interruttore sia **attivo**.
 > I nomi delle voci possono cambiare con gli aggiornamenti di Claude e variare
-> tra le versioni dell'interfaccia (in alcune compare "I tuoi plugin"). Fa fede
-> la guida ufficiale
+> tra le versioni dell'interfaccia (in alcune compaiono **Personalizza >
+> Competenze**). Fa fede la guida ufficiale
 > [Usa le competenze in Claude](https://support.claude.com/it/articles/12512180-using-skills-in-claude).
 ### Passo 4 — Prova che funzioni
 
@@ -215,8 +212,8 @@ costruisce prompt.
 Gli assistenti non aggiornano le skill da soli per gli account individuali.
 Quando esce una nuova versione, scarica di nuovo il pacchetto e ricaricalo:
 
-- **Claude:** in **Personalizza > Competenze** rimuovi la versione precedente
-  di `prompt-athena` e carica il nuovo `prompt-athena.skill`.
+- **Claude:** in **Plugin** rimuovi la versione precedente di `prompt-athena` e
+  carica il nuovo `prompt-athena.skill` con **Carica plugin**.
 - **Gemini:** nella pagina **Skills** ricarica il pacchetto `prompt-athena.zip`
   (o la cartella), oppure chiedi a Gemini di aggiornare la skill e i suoi file.
 - **Mistral:** in **Contesto > Skills** reimporta la cartella aggiornata della
@@ -227,9 +224,9 @@ skill `prompt-athena`.
 
 ## Problemi comuni
 
-- **Non vedo "Competenze" in Personalizza:** abilita prima l'esecuzione del
-  codice in **Impostazioni > Funzionalità**; se ancora non appare, il tuo piano
-  potrebbe non supportare le competenze personalizzate.
+- **Non vedo "Carica plugin":** abilita prima l'esecuzione del codice in
+  **Impostazioni > Funzionalità**; se ancora non appare, il tuo piano potrebbe
+  non supportare le skill personalizzate.
 - **Il caricamento viene rifiutato:** controlla di star caricando un file ZIP
   (`.skill` è uno ZIP) e che al suo interno ci sia la cartella `prompt-athena/`
   con dentro `SKILL.md`.
